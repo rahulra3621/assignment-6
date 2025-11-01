@@ -1,0 +1,48 @@
+.usercards>fieldset{
+    width: 270px;
+    margin-bottom: 50px;
+    background-color:greenyellow;
+    border-color: green;
+    transition: ease-in-out 0.2s;
+    border-radius: 10px;
+}
+.usercards>fieldset:hover{
+    transition: ease-in-out 0.2s;
+    background-color:rgb(130, 217, 0);
+    border-radius: 15px;
+}
+
+label{
+    font-weight: bold;
+    font-size: large;
+}
+
+button{
+    transition: ease 0.2s;
+    background-color:rgb(60, 254, 254);
+    color: rgb(234, 0, 255);
+    padding: 10px;
+    border-radius: 5px;
+    border-color: rgb(5, 128, 128);
+}
+button:hover{
+    transition: ease 0.4s;
+    background-color:rgb(49, 209, 209);
+    cursor: pointer;
+}
+.usercards{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+body{
+    background-color: rgb(135, 222, 221);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.userCard{
+    /* text-align: center; */
+    background-color: rgb(240, 145, 161);
+    margin-bottom: 10px;
+}
